@@ -12,12 +12,15 @@ body {
     margin-top: 60px;
 }
 
+#projectContent #cover {
+    width: 100%;
+}
+
 #projectContent #cover img {
     background-size: cover;
     width: 100%;
-    height: auto;
+    height: 100%;
 }
-
 #projectContent #cover a {
     margin: auto;
     border: 1px solid white;
@@ -25,8 +28,8 @@ body {
     position: absolute;
     width: 10%;
     height: 5%;
-    top: 50%;
-    left: 50%;
+    top: 55%;
+    left: 45%;
 }
 
 #projectContent #cover button {
