@@ -10,7 +10,7 @@
     display: inline;
 }
 
-@media screen and (max-width: 1030px) {
+@media screen and (max-width: 824px) {
     #logo {
         margin-left: 0px;
     }
